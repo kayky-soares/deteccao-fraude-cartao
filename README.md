@@ -73,3 +73,5 @@ Os valores nos gráficos estão padronizados e as contribuições do SHAP estão
 
 ## Como executar
 Abra o notebook no Google Colab e use *Ambiente de execução → Executar tudo*.
+
+## Observação: Projeto desenvolvido com apoio de IA (Claude) na escrita do código e da documentação. 
